@@ -3,16 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Manage Google Tasks in a GTD style with a terminal UI and JSON API.">
+  <meta name="description" content="gtd-tasks is a terminal app and JSON command-line interface for organizing your Google Tasks with the Getting Things Done (GTD) method.">
   <title>gtd-tasks</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <h1>gtd-tasks</h1>
-    <p>Manage your Google Tasks in a Getting Things Done (GTD) style.</p>
-    <p>gtd-tasks provides a terminal user interface and a JSON API for working with your tasks.</p>
-    <p><a href="https://github.com/doitian/gtd-tasks">View the project on GitHub</a></p>
+    <p><strong>gtd-tasks</strong> is an open-source productivity application that helps you organize your own Google Tasks using the Getting Things Done (GTD) method. It runs on your computer as a terminal user interface (TUI) and a command-line JSON API, so you can manage your to-do lists from the keyboard or from your own scripts.</p>
+    <p>This page is public and does not require signing in. The application is free to use and its source code is available on <a href="https://github.com/doitian/gtd-tasks">GitHub</a>.</p>
+
+    <h2>What gtd-tasks does</h2>
+    <ul>
+      <li>Shows your Google Tasks lists and the tasks and subtasks in them.</li>
+      <li>Captures new tasks and edits task titles, notes, and due dates.</li>
+      <li>Organizes tasks into GTD-style projects and next actions by nesting and reordering them.</li>
+      <li>Filters tasks by status, text, <code>#tag</code>, or <code>@context</code> written in task titles or notes.</li>
+      <li>Marks tasks as done or not done, and deletes tasks you no longer need.</li>
+      <li>Prints tasks as JSON so you can use them in your own scripts and automations.</li>
+    </ul>
+
+    <h2>How gtd-tasks uses your Google data</h2>
+    <p>When you sign in with Google, gtd-tasks asks for permission to view and manage your Google Tasks (<code>https://www.googleapis.com/auth/tasks</code>). It uses that access only to show and change your tasks when you ask it to. gtd-tasks runs on your own device and communicates directly with Google; your tasks are not sent to the developer or to any third party. For details, read the <a href="privacy-policy/">privacy policy</a>.</p>
+    <p>gtd-tasks only works with task lists and tasks. It does not use artificial intelligence, does not create, edit, or process images, and does not generate any media content.</p>
+
+    <h2>Contact</h2>
+    <p>For questions or support, open an issue on <a href="https://github.com/doitian/gtd-tasks/issues">GitHub</a>.</p>
   </main>
   <footer>
     <nav aria-label="Legal">
